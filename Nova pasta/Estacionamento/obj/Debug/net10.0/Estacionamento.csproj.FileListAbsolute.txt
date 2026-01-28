@@ -1,0 +1,14 @@
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\bin\Debug\net10.0\Estacionamento.exe
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\bin\Debug\net10.0\Estacionamento.deps.json
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\bin\Debug\net10.0\Estacionamento.runtimeconfig.json
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\bin\Debug\net10.0\Estacionamento.dll
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\bin\Debug\net10.0\Estacionamento.pdb
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.AssemblyInfoInputs.cache
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.AssemblyInfo.cs
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.csproj.CoreCompileInputs.cache
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.dll
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\refint\Estacionamento.dll
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.pdb
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\Estacionamento.genruntimeconfig.cache
+C:\Users\Pedro Guerra\Downloads\Nova pasta\Estacionamento\obj\Debug\net10.0\ref\Estacionamento.dll
